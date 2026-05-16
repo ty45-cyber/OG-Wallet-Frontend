@@ -1,0 +1,204 @@
+.page { padding-top: 48px; }
+
+.header {
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--text-primary);
+}
+
+.sub {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.panel {
+  background: var(--void-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panelTitle {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--cyan);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+
+.input {
+  width: 100%;
+  background: var(--void-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color var(--transition);
+}
+
+.input:focus { border-color: var(--border-bright); }
+.input::placeholder { color: var(--text-muted); }
+
+.checkBtn {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 10px 20px;
+  background: transparent;
+  color: var(--cyan);
+  border: 1px solid var(--border-bright);
+  border-radius: var(--radius);
+  transition: all var(--transition);
+}
+
+.checkBtn:hover:not(:disabled) {
+  background: var(--cyan-glow);
+}
+
+.checkBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.checkResult {
+  padding: 16px;
+  border: 1px solid;
+  border-radius: var(--radius);
+  background: var(--void-3);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.flaggedBadge {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--red);
+}
+
+.cleanBadge {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--green);
+}
+
+.checkMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.checkMeta b { color: var(--text-primary); }
+
+.checkDesc {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  padding-top: 4px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldLabel {
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.select {
+  width: 100%;
+  background: var(--void-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color var(--transition);
+  appearance: none;
+  cursor: pointer;
+}
+
+.select:focus { border-color: var(--border-bright); }
+
+.textarea {
+  width: 100%;
+  background: var(--void-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 10px 14px;
+  outline: none;
+  resize: vertical;
+  transition: border-color var(--transition);
+}
+
+.textarea:focus { border-color: var(--border-bright); }
+.textarea::placeholder { color: var(--text-muted); }
+
+.reportStatus {
+  padding: 10px 14px;
+  border: 1px solid;
+  border-radius: var(--radius);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  background: var(--void-3);
+}
+
+.reportBtn {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 12px 20px;
+  background: var(--red-glow);
+  color: var(--red);
+  border: 1px solid var(--red-dim);
+  border-radius: var(--radius);
+  transition: all var(--transition);
+  margin-top: 4px;
+}
+
+.reportBtn:hover {
+  background: var(--red);
+  color: var(--void);
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+}
